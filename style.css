@@ -6,14 +6,16 @@
   --soft: #555;
   --muted: #888;
   --hair: #e3e3e3;
-  --font: "Inter Tight", "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", sans-serif;
-  --mono: "SF Mono", ui-monospace, Menlo, "PingFang SC", monospace;
+  --song: "Songti SC", STSong, "Noto Serif CJK SC", SimSun, serif;
+  --font: Georgia, "Times New Roman", var(--song);
+  --display: Baskerville, var(--font);
+  --mono: "SF Mono", ui-monospace, Menlo, monospace;
   /* 页面最宽 1440px，更宽的屏幕两侧留白；间距跟着视口走但到这个宽度就封顶 */
   --max: 1440px;
   --gutter: clamp(16px, 2.4vw, 36px);
   --col-gap: clamp(12px, 1.6vw, 24px);
   --title-rail: clamp(32px, 11vw, 150px);
-  --title-size: min(10vw, 17vh, 130px);
+  --title-size: min(9.4vw, 17vh, 130px);
   color-scheme: only light;
 }
 
@@ -64,8 +66,8 @@ ul { padding: 0; list-style: none; }
   bottom: var(--gutter);
   writing-mode: vertical-rl;
   transform: rotate(180deg);
-  font: 800 var(--title-size)/1 var(--font);
-  letter-spacing: -.065em;
+  font: italic 700 var(--title-size)/1 var(--display);
+  letter-spacing: -.035em;
   white-space: nowrap;
   pointer-events: none;
 }
@@ -141,8 +143,9 @@ ul { padding: 0; list-style: none; }
   min-height: 32px;
   gap: clamp(12px, 2.4vw, 36px);
   font-size: clamp(15px, 1.4vw, 20px);
+  font-weight: 600;
 }
-.about p { grid-column: 1 / 6; margin-top: 14px; font-size: 13px; color: var(--soft); }
+.about p { grid-column: 1 / 6; margin-top: 14px; font-size: 15px; color: var(--soft); }
 .poster-page .about p { grid-column: 1 / -1; text-align: center; }
 
 .cityscape {
@@ -159,12 +162,12 @@ ul { padding: 0; list-style: none; }
 .index-head {
   padding-bottom: 8px;
   border-bottom: 1px solid var(--ink);
-  font: 11px var(--mono);
+  font: 600 12px var(--font);
   color: var(--muted);
   text-transform: uppercase;
   letter-spacing: .06em;
 }
-.group { padding: 22px 0 6px; font-size: 12px; font-weight: 600; }
+.group { padding: 22px 0 6px; font: 600 15px/1.3 var(--display); }
 
 .row {
   padding: 11px 0;
@@ -188,12 +191,12 @@ ul { padding: 0; list-style: none; }
 
 .num { font: 12px var(--mono); }
 .name {
-  font: 600 clamp(19px, 1.75cqw, 30px)/1.2 var(--font);
-  letter-spacing: -.025em;
+  font: 600 clamp(19px, 2.2cqw, 24px)/1.25 var(--display);
+  letter-spacing: -.02em;
   overflow-wrap: anywhere;
 }
-.desc { font-size: 13px; color: var(--soft); }
-.state { font-size: 12px; }
+.desc { font-size: 15px; line-height: 1.6; color: var(--soft); }
+.state { font-size: 13px; }
 
 /* ---------- 页脚 ---------- */
 .site-footer {
