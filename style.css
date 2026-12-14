@@ -66,7 +66,7 @@ ul { padding: 0; list-style: none; }
   bottom: var(--gutter);
   writing-mode: vertical-rl;
   transform: rotate(180deg);
-  font: italic 700 var(--title-size)/1 var(--display);
+  font: 700 var(--title-size)/1 var(--display);
   letter-spacing: -.035em;
   white-space: nowrap;
   pointer-events: none;
