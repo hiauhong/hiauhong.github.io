@@ -175,16 +175,15 @@ ul { padding: 0; list-style: none; }
 .group + .row { border-top-color: var(--ink); }
 @media (hover: hover) {
   .row:hover { background: var(--ink); color: var(--bg); }
-  .row:hover .desc, .row:hover .type { color: color-mix(in srgb, var(--bg) 70%, var(--ink)); }
+  .row:hover .desc { color: color-mix(in srgb, var(--bg) 70%, var(--ink)); }
 }
 .row:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 
 /* 列位置：表头和行共用 */
 .c-num { grid-column: 1 / 2; padding-left: 4px; }
 .c-name { grid-column: 2 / 6; }
-.c-desc { grid-column: 6 / 10; }
-.c-type { grid-column: 10 / 12; }
-.c-state { grid-column: 12 / 13; text-align: right; padding-right: 4px; }
+.c-desc { grid-column: 6 / 12; }
+.c-state { grid-column: 12 / 13; justify-self: end; white-space: nowrap; padding-right: 4px; }
 .devices-page .c-desc { grid-column: 6 / 13; text-align: right; }
 
 .num { font: 12px var(--mono); }
@@ -194,7 +193,6 @@ ul { padding: 0; list-style: none; }
   overflow-wrap: anywhere;
 }
 .desc { font-size: 13px; color: var(--soft); }
-.type { font-size: 12px; color: var(--soft); }
 .state { font-size: 12px; }
 
 /* ---------- 页脚 ---------- */
@@ -218,7 +216,7 @@ ul { padding: 0; list-style: none; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
-/* ---------- 窄屏：12 栏收成「编号 / 名称 / 状态」+ 说明另起一行 ---------- */
+/* ---------- 窄屏：12 栏收成「编号 / 名称 / 链接」+ 说明另起一行 ---------- */
 @media (max-width: 760px) {
   :root { --gutter: 16px; }
   .poster-page { padding-bottom: 110px; }
@@ -234,5 +232,4 @@ ul { padding: 0; list-style: none; }
   .c-name { grid-column: 2; }
   .c-state { grid-column: 3; padding-right: 0; }
   .c-desc { grid-column: 2 / 4; grid-row: 2; }
-  .c-type { display: none; }
 }
